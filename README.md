@@ -158,6 +158,7 @@ This repo acts as your **DSA journey logbook** 📒
 | [0084-largest-rectangle-in-histogram](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0085-maximal-rectangle/) | Hard |
 | [0136-single-number](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0136-single-number/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0189-rotate-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -456,6 +457,7 @@ This repo acts as your **DSA journey logbook** 📒
 | [0053-maximum-subarray](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0070-climbing-stairs/) | Easy |
 | [0085-maximal-rectangle](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0085-maximal-rectangle/) | Hard |
+| [0152-maximum-product-subarray](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0392-is-subsequence](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/leoxmarcos/LeetCode-Tracker/tree/main/0678-valid-parenthesis-string/) | Medium |
